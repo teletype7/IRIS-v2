@@ -6,6 +6,7 @@ finish getting 3d models for parts
 finishing touches on board
  - fix silkscreens
  - gps pps and rst
+ - soldermask stuff with sensors
  - final pass over boards
 basic test firmware (test of all components, not just most)
  - must validate telemetry
